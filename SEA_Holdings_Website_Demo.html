@@ -1,0 +1,2288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEA Holdings & Investmentss (Pty) Ltd — Reliable Technical & Branding Solutions</title>
+<meta name="description" content="Johannesburg-based technical and branding solutions. Solar panels, CCTV, air conditioning, vehicle branding, signage and corporate branding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=Barlow+Condensed:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1B2B6B;
+    --navy-dark: #111e4a;
+    --navy-light: #243580;
+    --gold: #C9A84C;
+    --gold-light: #e2c06a;
+    --gold-dark: #a07830;
+    --white: #FFFFFF;
+    --off-white: #F8F7F4;
+    --gray-light: #F0EEE9;
+    --gray-mid: #C8C4BA;
+    --gray-text: #666055;
+    --dark: #1a1714;
+    --success: #2D7A4F;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--off-white);
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+
+  /* ─── PAGES ─── */
+  .page { display: none; min-height: 100vh; }
+  .page.active { display: block; }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: var(--navy);
+    height: 72px;
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    justify-content: space-between;
+    border-bottom: 3px solid var(--gold);
+    box-shadow: 0 4px 32px rgba(0,0,0,0.35);
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .nav-logo-mark {
+    width: 46px;
+    height: 46px;
+    background: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 15%, 50% 0%, 100% 15%, 100% 85%, 50% 100%, 0 85%);
+    flex-shrink: 0;
+  }
+
+  .nav-logo-mark span {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--navy);
+    letter-spacing: 1px;
+  }
+
+  .nav-logo-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nav-logo-text .co-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px;
+    color: var(--white);
+    letter-spacing: 2px;
+    line-height: 1;
+  }
+
+  .nav-logo-text .co-tag {
+    font-family: 'Barlow', sans-serif;
+    font-size: 10px;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    cursor: pointer;
+  }
+
+  .nav-links a:hover, .nav-links a.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+  }
+
+  .nav-cta {
+    background: var(--gold) !important;
+    color: var(--navy) !important;
+    padding: 9px 20px !important;
+    border-radius: 3px !important;
+    border: none !important;
+    font-weight: 700 !important;
+    transition: background 0.2s !important;
+    margin-left: 8px;
+  }
+
+  .nav-cta:hover { background: var(--gold-light) !important; }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    background: var(--navy-dark);
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding-top: 72px;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: 
+      linear-gradient(135deg, rgba(27,43,107,0.97) 0%, rgba(17,30,74,0.85) 60%, rgba(201,168,76,0.12) 100%);
+    z-index: 1;
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(rgba(201,168,76,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index: 0;
+  }
+
+  .hero-accent {
+    position: absolute;
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.15);
+    z-index: 0;
+  }
+
+  .hero-accent::before {
+    content: '';
+    position: absolute;
+    inset: 60px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.1);
+  }
+
+  .hero-accent::after {
+    content: '';
+    position: absolute;
+    inset: 120px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 40px;
+    width: 100%;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,168,76,0.12);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    margin-bottom: 32px;
+    animation: fadeSlideUp 0.8s ease both;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.4); }
+  }
+
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(56px, 8vw, 110px);
+    color: var(--white);
+    line-height: 0.9;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    animation: fadeSlideUp 0.8s 0.1s ease both;
+  }
+
+  .hero h1 .gold-word { color: var(--gold); }
+
+  .hero h1 .outline-word {
+    -webkit-text-stroke: 2px var(--white);
+    color: transparent;
+  }
+
+  .hero-sub {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(18px, 2.5vw, 26px);
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 48px;
+    font-weight: 400;
+    animation: fadeSlideUp 0.8s 0.2s ease both;
+  }
+
+  .hero-sub em {
+    color: var(--gold);
+    font-style: italic;
+    font-family: 'Barlow', sans-serif;
+    letter-spacing: 0;
+    font-weight: 500;
+    font-size: 0.9em;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    animation: fadeSlideUp 0.8s 0.3s ease both;
+    margin-bottom: 80px;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 16px 32px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-primary::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.15);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  .btn-primary:hover::after { transform: translateX(0); }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.4); }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: var(--white);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 30px;
+    text-decoration: none;
+    border: 2px solid rgba(255,255,255,0.4);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-stats {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+    animation: fadeSlideUp 0.8s 0.4s ease both;
+  }
+
+  .hero-stat { text-align: left; }
+
+  .hero-stat .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    color: var(--gold);
+    line-height: 1;
+    letter-spacing: 2px;
+  }
+
+  .hero-stat .label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .hero-divider {
+    width: 1px;
+    height: 60px;
+    background: rgba(255,255,255,0.15);
+    align-self: center;
+  }
+
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ─── SECTION WRAPPER ─── */
+  .section { padding: 100px 40px; }
+  .section-narrow { max-width: 1200px; margin: 0 auto; }
+  .section-alt { background: var(--gray-light); }
+  .section-dark { background: var(--navy); }
+
+  .section-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .section-tag::before {
+    content: '';
+    width: 24px;
+    height: 2px;
+    background: var(--gold);
+  }
+
+  .section-heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(40px, 5vw, 64px);
+    color: var(--navy);
+    line-height: 1;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+  }
+
+  .section-dark .section-heading { color: var(--white); }
+  .section-dark .section-tag { color: var(--gold); }
+
+  .section-intro {
+    font-size: 17px;
+    color: var(--gray-text);
+    max-width: 560px;
+    line-height: 1.7;
+  }
+
+  /* ─── SERVICE CARDS ─── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2px;
+    margin-top: 60px;
+    background: var(--gray-mid);
+  }
+
+  .service-card {
+    background: var(--white);
+    padding: 44px 36px;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 4px solid transparent;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+    transform-origin: left;
+  }
+
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-card:hover { transform: translateY(-4px); box-shadow: 0 20px 48px rgba(27,43,107,0.12); border-bottom-color: var(--gold); }
+
+  .service-icon {
+    width: 64px;
+    height: 64px;
+    background: rgba(201,168,76,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    font-size: 28px;
+    transition: background 0.3s;
+  }
+
+  .service-card:hover .service-icon { background: var(--gold); }
+
+  .service-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    color: var(--navy);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+
+  .service-card p {
+    font-size: 14px;
+    color: var(--gray-text);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+
+  .service-link {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: gap 0.2s;
+  }
+
+  .service-link:hover { gap: 14px; }
+
+  /* ─── WHY CHOOSE US ─── */
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-top: 60px;
+  }
+
+  .why-visual {
+    position: relative;
+  }
+
+  .why-img-box {
+    width: 100%;
+    aspect-ratio: 4/3;
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .why-img-inner {
+    position: absolute;
+    inset: 0;
+    background: 
+      linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 50%, rgba(201,168,76,0.2) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 120px;
+    color: rgba(201,168,76,0.15);
+    letter-spacing: 4px;
+  }
+
+  .why-badge {
+    position: absolute;
+    bottom: -24px;
+    right: -24px;
+    width: 100px;
+    height: 100px;
+    background: var(--gold);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .why-badge .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    color: var(--navy);
+    line-height: 1;
+  }
+
+  .why-badge .txt {
+    font-size: 9px;
+    color: var(--navy);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .why-list { list-style: none; }
+
+  .why-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(27,43,107,0.08);
+    align-items: flex-start;
+  }
+
+  .why-item:last-child { border-bottom: none; }
+
+  .why-tick {
+    width: 36px;
+    height: 36px;
+    background: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 900;
+    margin-top: 2px;
+  }
+
+  .why-item h4 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+  }
+
+  .why-item p { font-size: 14px; color: var(--gray-text); line-height: 1.6; }
+
+  /* ─── CONTACT STRIP ─── */
+  .contact-strip {
+    background: var(--navy);
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    align-items: center;
+    border-top: 4px solid var(--gold);
+  }
+
+  .contact-strip-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .contact-strip-icon {
+    width: 44px;
+    height: 44px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .contact-strip-item .label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+  }
+
+  .contact-strip-item .value {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.5px;
+  }
+
+  .contact-strip-item .value a { color: var(--gold); text-decoration: none; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--navy-dark);
+    padding: 60px 40px 32px;
+    border-top: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .footer-brand .name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    color: var(--white);
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+  }
+
+  .footer-brand .tagline {
+    font-size: 12px;
+    color: var(--gold);
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+
+  .footer-brand p { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.7; }
+
+  .footer-col h4 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+
+  .footer-col a {
+    display: block;
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .footer-col a:hover { color: var(--gold); }
+
+  .footer-contact-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+    align-items: flex-start;
+  }
+
+  .footer-contact-item .ico { font-size: 14px; margin-top: 2px; flex-shrink: 0; }
+  .footer-contact-item .txt { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.5; }
+  .footer-contact-item .txt a { color: var(--gold); text-decoration: none; }
+
+  .footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-bottom p { font-size: 12px; color: rgba(255,255,255,0.25); }
+
+  /* ─── WHATSAPP FAB ─── */
+  .whatsapp-fab {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    z-index: 999;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: waEnter 0.5s 1s both;
+    text-decoration: none;
+  }
+
+  .whatsapp-fab::before {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px solid rgba(37,211,102,0.4);
+    animation: waPulse 2s infinite;
+  }
+
+  @keyframes waPulse {
+    0%, 100% { transform: scale(1); opacity: 0.6; }
+    50% { transform: scale(1.3); opacity: 0; }
+  }
+
+  @keyframes waEnter {
+    from { opacity: 0; transform: scale(0) rotate(-180deg); }
+    to { opacity: 1; transform: scale(1) rotate(0); }
+  }
+
+  .whatsapp-fab:hover { transform: scale(1.1); box-shadow: 0 8px 32px rgba(37,211,102,0.6); }
+  .whatsapp-fab svg { width: 30px; height: 30px; }
+
+  /* ─── SERVICES PAGE ─── */
+  .page-hero {
+    background: var(--navy);
+    padding: 140px 40px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .page-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -2px; left: 0; right: 0;
+    height: 4px;
+    background: var(--gold);
+  }
+
+  .page-hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .page-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .page-hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(48px, 6vw, 80px);
+    color: var(--white);
+    letter-spacing: 3px;
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+
+  .page-hero .sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.55);
+    max-width: 480px;
+    line-height: 1.7;
+  }
+
+  /* ─── ANCHOR NAV ─── */
+  .anchor-nav {
+    background: var(--white);
+    border-bottom: 2px solid var(--gray-light);
+    position: sticky;
+    top: 72px;
+    z-index: 100;
+  }
+
+  .anchor-nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .anchor-nav-inner::-webkit-scrollbar { display: none; }
+
+  .anchor-btn {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 16px 24px;
+    color: var(--gray-text);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    transition: all 0.2s;
+    text-decoration: none;
+  }
+
+  .anchor-btn:hover, .anchor-btn.active { color: var(--navy); border-bottom-color: var(--gold); }
+
+  /* ─── SERVICE DETAIL ─── */
+  .service-section {
+    padding: 96px 40px;
+  }
+
+  .service-section:nth-child(even) { background: var(--gray-light); }
+
+  .service-section-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .service-section:nth-child(even) .service-section-inner { direction: rtl; }
+  .service-section:nth-child(even) .service-section-inner > * { direction: ltr; }
+
+  .service-img {
+    aspect-ratio: 4/3;
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .service-img-inner {
+    font-size: 96px;
+    opacity: 0.6;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 4px 20px rgba(0,0,0,0.3));
+  }
+
+  .service-img::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  }
+
+  .service-img-label {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    background: rgba(201,168,76,0.9);
+    padding: 12px 20px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--navy);
+  }
+
+  .service-text h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: var(--navy);
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-bottom: 20px;
+  }
+
+  .service-text p {
+    font-size: 16px;
+    color: var(--gray-text);
+    line-height: 1.75;
+    margin-bottom: 28px;
+  }
+
+  .feature-list { list-style: none; margin-bottom: 36px; }
+
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(27,43,107,0.06);
+    font-size: 15px;
+    color: var(--dark);
+    font-weight: 500;
+  }
+
+  .feature-item:last-child { border-bottom: none; }
+
+  .feature-item::before {
+    content: '✓';
+    width: 26px;
+    height: 26px;
+    background: var(--gold);
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+
+  /* ─── ABOUT ─── */
+  .about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .about-visual {
+    background: var(--navy);
+    aspect-ratio: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .about-visual-inner {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 180px;
+    color: rgba(201,168,76,0.12);
+    letter-spacing: 4px;
+    line-height: 1;
+    position: relative;
+    z-index: 1;
+  }
+
+  .about-visual::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+  }
+
+  .about-visual-badge {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    background: var(--gold);
+    padding: 16px 20px;
+    text-align: center;
+  }
+
+  .about-visual-badge .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: var(--navy);
+    line-height: 1;
+  }
+
+  .about-visual-badge .txt {
+    font-size: 10px;
+    color: var(--navy);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .about-text h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: var(--navy);
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-bottom: 24px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+    color: var(--gray-text);
+    line-height: 1.75;
+    margin-bottom: 20px;
+  }
+
+  .stats-bar {
+    background: var(--navy);
+    padding: 60px 40px;
+    margin: 0;
+  }
+
+  .stats-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    text-align: center;
+  }
+
+  .stat-block {
+    padding: 20px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .stat-block:last-child { border-right: none; }
+
+  .stat-block .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    color: var(--gold);
+    line-height: 1;
+    letter-spacing: 2px;
+  }
+
+  .stat-block .label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-top: 4px;
+  }
+
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 60px;
+  }
+
+  .value-card {
+    text-align: center;
+    padding: 48px 32px;
+    background: var(--white);
+    border-bottom: 4px solid transparent;
+    transition: border-color 0.3s;
+  }
+
+  .value-card:hover { border-color: var(--gold); }
+
+  .value-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .value-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: var(--navy);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+
+  .value-card p { font-size: 14px; color: var(--gray-text); line-height: 1.7; }
+
+  /* ─── GALLERY ─── */
+  .filter-tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .filter-btn {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid var(--navy);
+    color: var(--navy);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--navy);
+    color: var(--gold);
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .gallery-item {
+    aspect-ratio: 4/3;
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+
+  .gallery-item:hover { transform: scale(0.98); }
+
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+
+  .gallery-item-inner {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 56px;
+    color: rgba(201,168,76,0.4);
+  }
+
+  .gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(201,168,76,0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .gallery-overlay .ico { font-size: 32px; color: var(--navy); }
+
+  .gallery-overlay .title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--navy);
+    margin-top: 8px;
+  }
+
+  .gallery-item .cat-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    z-index: 1;
+  }
+
+  /* ─── CONTACT PAGE ─── */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 40px;
+  }
+
+  .contact-form-wrap h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    color: var(--navy);
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+
+  .contact-form-wrap .sub {
+    font-size: 15px;
+    color: var(--gray-text);
+    margin-bottom: 40px;
+    line-height: 1.6;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+  }
+
+  .form-group label {
+    display: block;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background: var(--white);
+    border: 2px solid var(--gray-mid);
+    font-family: 'Barlow', sans-serif;
+    font-size: 15px;
+    color: var(--dark);
+    transition: border-color 0.2s;
+    outline: none;
+    -webkit-appearance: none;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--gold);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 120px; }
+
+  .contact-info-wrap h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 40px;
+    color: var(--navy);
+    letter-spacing: 2px;
+    margin-bottom: 32px;
+  }
+
+  .contact-info-item {
+    display: flex;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .contact-info-item:last-child { border-bottom: none; }
+
+  .contact-info-icon {
+    width: 52px;
+    height: 52px;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .contact-info-item .lbl {
+    font-size: 11px;
+    color: var(--gray-text);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .contact-info-item .val {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark);
+    line-height: 1.4;
+  }
+
+  .contact-info-item .val a { color: var(--navy); text-decoration: none; }
+  .contact-info-item .val a:hover { color: var(--gold); }
+
+  .map-box {
+    background: var(--gray-light);
+    margin: 0 40px 100px;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    aspect-ratio: 16/5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--gray-mid);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .map-placeholder {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .map-placeholder .icon { font-size: 48px; display: block; margin-bottom: 16px; }
+
+  .map-placeholder h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: var(--navy);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .map-placeholder p { font-size: 14px; color: var(--gray-text); }
+
+  .map-box::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(27,43,107,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(27,43,107,0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  /* ─── FORM SUCCESS ─── */
+  .form-success {
+    display: none;
+    background: rgba(45,122,79,0.08);
+    border: 2px solid var(--success);
+    padding: 24px;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .form-success .ico { font-size: 32px; margin-bottom: 8px; display: block; }
+  .form-success h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 700; color: var(--success); margin-bottom: 4px; }
+  .form-success p { font-size: 14px; color: var(--gray-text); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .why-grid, .about-story, .service-section-inner, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-inner { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .values-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 56px; }
+    .service-section:nth-child(even) .service-section-inner { direction: ltr; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    nav { padding: 0 20px; }
+    .nav-links { display: none; }
+    .section { padding: 60px 20px; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .contact-strip { gap: 24px; }
+    .hero-stats { gap: 24px; }
+  }
+
+  /* ─── SCROLL REVEAL ─── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <a class="nav-logo" onclick="showPage('home')">
+    <div class="nav-logo-mark"><span>SEA</span></div>
+    <div class="nav-logo-text">
+      <span class="co-name">SEA Holdings</span>
+      <span class="co-tag">& Investmentss (Pty) Ltd</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a onclick="showPage('home')" data-page="home">Home</a></li>
+    <li><a onclick="showPage('services')" data-page="services">Services</a></li>
+    <li><a onclick="showPage('about')" data-page="about">About Us</a></li>
+    <li><a onclick="showPage('gallery')" data-page="gallery">Gallery</a></li>
+    <li><a onclick="showPage('contact')" data-page="contact">Contact</a></li>
+    <li><a onclick="showPage('contact')" class="nav-cta">Get a Quote →</a></li>
+  </ul>
+</nav>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- HOME PAGE -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-bg"></div>
+    <div class="hero-accent"></div>
+    <div class="hero-content">
+      <div class="hero-badge">📍 Johannesburg-Based Team</div>
+      <h1>
+        <span class="gold-word">SEA</span><br>
+        <span class="outline-word">HOLDINGS</span><br>
+        &amp; INVESTMENTS
+      </h1>
+      <p class="hero-sub">Reliable <em>Technical</em> &amp; Branding Solutions</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('contact')">Get a Free Quote →</button>
+        <button class="btn-secondary" onclick="window.open('tel:+27827516982')">📞 Call Us Now</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num">4+</div>
+          <div class="label">Services Offered</div>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <div class="num">JHB</div>
+          <div class="label">Based &amp; Operating</div>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <div class="num">082</div>
+          <div class="label">751 6982</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES GRID -->
+  <section class="section">
+    <div class="section-narrow">
+      <div class="reveal">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-heading">OUR SERVICES</h2>
+        <p class="section-intro">From solar energy solutions to CCTV surveillance and professional branding — we deliver quality technical and creative services across Johannesburg.</p>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-card" onclick="showPage('services')">
+          <div class="service-icon">☀️</div>
+          <h3>Solar Panels</h3>
+          <p>Supply and installation of high-performance solar panels. Reduce energy costs and power your property with clean, sustainable energy.</p>
+          <span class="service-link">Learn More <span>→</span></span>
+        </div>
+        <div class="service-card" onclick="showPage('services')">
+          <div class="service-icon">📹</div>
+          <h3>CCTV Systems</h3>
+          <p>Professional installation of CCTV and surveillance systems. Protect your home, business, or property 24/7 with cutting-edge technology.</p>
+          <span class="service-link">Learn More <span>→</span></span>
+        </div>
+        <div class="service-card" onclick="showPage('services')">
+          <div class="service-icon">❄️</div>
+          <h3>Air Conditioning</h3>
+          <p>Supply and installation of quality air conditioning units. Stay comfortable year-round with our professional AC solutions and support.</p>
+          <span class="service-link">Learn More <span>→</span></span>
+        </div>
+        <div class="service-card" onclick="showPage('services')">
+          <div class="service-icon">✦</div>
+          <h3>Branding Services</h3>
+          <p>Vehicle branding, signage and corporate branding solutions. Make your brand visible and memorable with professional design and print.</p>
+          <span class="service-link">Learn More <span>→</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section section-alt">
+    <div class="section-narrow">
+      <div class="why-grid">
+        <div class="why-visual reveal">
+          <div class="why-img-box">
+            <div class="why-img-inner">SEA</div>
+          </div>
+          <div class="why-badge">
+            <div class="num">JHB</div>
+            <div class="txt">Based Team</div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="section-tag">Our Advantage</div>
+          <h2 class="section-heading">WHY CHOOSE SEA?</h2>
+          <ul class="why-list">
+            <li class="why-item">
+              <div class="why-tick">✓</div>
+              <div>
+                <h4>Professional &amp; Reliable Service</h4>
+                <p>We show up on time, every time. Our team is committed to delivering quality work with professionalism at every stage.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <div class="why-tick">✓</div>
+              <div>
+                <h4>Quality Workmanship</h4>
+                <p>Every installation and branding project is executed to the highest standard using quality materials and proven techniques.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <div class="why-tick">✓</div>
+              <div>
+                <h4>Competitive Pricing</h4>
+                <p>We offer fair, transparent pricing without compromising on quality. Get market-beating rates with no hidden costs.</p>
+              </div>
+            </li>
+            <li class="why-item">
+              <div class="why-tick">✓</div>
+              <div>
+                <h4>Johannesburg-Based Team</h4>
+                <p>We're local. Faster response times, better knowledge of the area, and ongoing support you can count on.</p>
+              </div>
+            </li>
+          </ul>
+          <button class="btn-primary" style="margin-top: 32px;" onclick="showPage('contact')">Get a Free Quote →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT STRIP -->
+  <div class="contact-strip">
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">📍</div>
+      <div>
+        <div class="label">Address</div>
+        <div class="value">12 Collage Street, Malvern, Johannesburg</div>
+      </div>
+    </div>
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">📞</div>
+      <div>
+        <div class="label">Call / WhatsApp</div>
+        <div class="value"><a href="tel:+27827516982">082 751 6982</a></div>
+      </div>
+    </div>
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">✉️</div>
+      <div>
+        <div class="label">Email</div>
+        <div class="value"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="name">SEA HOLDINGS AND INVESTMENTSS</div>
+        <div class="tagline">Reliable Technical &amp; Branding Solutions</div>
+        <p>A Johannesburg-based company delivering professional solar, CCTV, air conditioning and branding services with quality and reliability at our core.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a onclick="showPage('services')">Solar Panels</a>
+        <a onclick="showPage('services')">CCTV Systems</a>
+        <a onclick="showPage('services')">Air Conditioning</a>
+        <a onclick="showPage('services')">Branding</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a onclick="showPage('about')">About Us</a>
+        <a onclick="showPage('gallery')">Gallery</a>
+        <a onclick="showPage('contact')">Contact</a>
+        <a onclick="showPage('contact')">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <span class="ico">📍</span>
+          <span class="txt">12 Collage Street, Malvern, Johannesburg</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="ico">📞</span>
+          <span class="txt"><a href="tel:+27827516982">082 751 6982</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="ico">✉️</span>
+          <span class="txt"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SEA Holdings and Investmentss (Pty) Ltd. All rights reserved.</p>
+      <p>Reg. No: (Pty) Ltd · Johannesburg, Gauteng</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- SERVICES PAGE -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-services" class="page">
+  <div class="page-hero">
+    <div class="page-hero-grid"></div>
+    <div class="page-hero-content">
+      <div class="section-tag">What We Offer</div>
+      <h1>OUR SERVICES</h1>
+      <p class="sub">From solar energy to surveillance systems, air conditioning and professional branding — SEA Holdings delivers complete technical and visual solutions across Johannesburg.</p>
+    </div>
+  </div>
+
+  <nav class="anchor-nav">
+    <div class="anchor-nav-inner">
+      <a class="anchor-btn active" onclick="scrollToService('solar')">☀️ Solar Panels</a>
+      <a class="anchor-btn" onclick="scrollToService('cctv')">📹 CCTV Systems</a>
+      <a class="anchor-btn" onclick="scrollToService('aircon')">❄️ Air Conditioning</a>
+      <a class="anchor-btn" onclick="scrollToService('branding')">✦ Branding</a>
+    </div>
+  </nav>
+
+  <div id="svc-solar" class="service-section">
+    <div class="service-section-inner">
+      <div class="service-img">
+        <div class="service-img-inner">☀️</div>
+        <div class="service-img-label">Solar Supply &amp; Installation</div>
+      </div>
+      <div class="service-text">
+        <div class="section-tag">Energy Solutions</div>
+        <h2>SOLAR PANELS</h2>
+        <p>Take control of your energy costs with our professional solar panel supply and installation service. We assess your property, design the optimal system, and install it to the highest standard — giving you clean, reliable power for years to come.</p>
+        <ul class="feature-list">
+          <li class="feature-item">Solar panel supply from trusted manufacturers</li>
+          <li class="feature-item">Full residential and commercial installation</li>
+          <li class="feature-item">System design and energy assessment</li>
+          <li class="feature-item">Grid-tied and off-grid solutions</li>
+          <li class="feature-item">Post-installation support and maintenance advice</li>
+        </ul>
+        <button class="btn-primary" onclick="showPage('contact')">Request a Quote →</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="svc-cctv" class="service-section">
+    <div class="service-section-inner">
+      <div class="service-img">
+        <div class="service-img-inner">📹</div>
+        <div class="service-img-label">CCTV &amp; Surveillance Systems</div>
+      </div>
+      <div class="service-text">
+        <div class="section-tag">Security Solutions</div>
+        <h2>CCTV &amp; SURVEILLANCE</h2>
+        <p>Protect what matters most with our professional CCTV installation and surveillance system solutions. We supply, install and configure systems for homes, businesses and commercial properties across Johannesburg.</p>
+        <ul class="feature-list">
+          <li class="feature-item">HD and 4K camera systems</li>
+          <li class="feature-item">Indoor and outdoor installations</li>
+          <li class="feature-item">Remote viewing via mobile and desktop</li>
+          <li class="feature-item">Motion detection and alert systems</li>
+          <li class="feature-item">DVR/NVR setup and configuration</li>
+        </ul>
+        <button class="btn-primary" onclick="showPage('contact')">Request a Quote →</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="svc-aircon" class="service-section">
+    <div class="service-section-inner">
+      <div class="service-img">
+        <div class="service-img-inner">❄️</div>
+        <div class="service-img-label">Air Conditioning Supply &amp; Installation</div>
+      </div>
+      <div class="service-text">
+        <div class="section-tag">Climate Control</div>
+        <h2>AIR CONDITIONING</h2>
+        <p>Stay comfortable year-round with our air conditioning supply and installation service. We source quality units and provide expert installation for residential and commercial spaces throughout Johannesburg and surrounding areas.</p>
+        <ul class="feature-list">
+          <li class="feature-item">Split, cassette, and ducted systems</li>
+          <li class="feature-item">Residential and commercial installations</li>
+          <li class="feature-item">Energy-efficient unit recommendations</li>
+          <li class="feature-item">Professional mounting and wiring</li>
+          <li class="feature-item">Post-installation testing and commissioning</li>
+        </ul>
+        <button class="btn-primary" onclick="showPage('contact')">Request a Quote →</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="svc-branding" class="service-section">
+    <div class="service-section-inner">
+      <div class="service-img">
+        <div class="service-img-inner">✦</div>
+        <div class="service-img-label">Professional Branding Services</div>
+      </div>
+      <div class="service-text">
+        <div class="section-tag">Branding &amp; Design</div>
+        <h2>BRANDING SERVICES</h2>
+        <p>Make your brand impossible to ignore. Our branding division handles everything from vehicle wraps to corporate signage and full brand identity packages. We help businesses in Johannesburg look professional, memorable, and consistent.</p>
+        <ul class="feature-list">
+          <li class="feature-item">Vehicle branding and fleet wraps</li>
+          <li class="feature-item">Signage — outdoor, indoor, illuminated</li>
+          <li class="feature-item">Corporate branding packages</li>
+          <li class="feature-item">Branded workwear and promotional items</li>
+          <li class="feature-item">Design, print and installation in-house</li>
+        </ul>
+        <button class="btn-primary" onclick="showPage('contact')">Request a Quote →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-strip">
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">📞</div>
+      <div>
+        <div class="label">Call / WhatsApp</div>
+        <div class="value"><a href="tel:+27827516982">082 751 6982</a></div>
+      </div>
+    </div>
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">✉️</div>
+      <div>
+        <div class="label">Email</div>
+        <div class="value"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></div>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="showPage('contact')" style="flex-shrink:0;">Get a Free Quote →</button>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="name">SEA HOLDINGS AND INVESTMENTSS</div>
+        <div class="tagline">Reliable Technical &amp; Branding Solutions</div>
+        <p>Johannesburg-based company delivering professional technical and branding services.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a onclick="scrollToService('solar')">Solar Panels</a>
+        <a onclick="scrollToService('cctv')">CCTV Systems</a>
+        <a onclick="scrollToService('aircon')">Air Conditioning</a>
+        <a onclick="scrollToService('branding')">Branding</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About Us</a>
+        <a onclick="showPage('gallery')">Gallery</a>
+        <a onclick="showPage('contact')">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><span class="ico">📍</span><span class="txt">12 Collage Street, Malvern, Johannesburg</span></div>
+        <div class="footer-contact-item"><span class="ico">📞</span><span class="txt"><a href="tel:+27827516982">082 751 6982</a></span></div>
+        <div class="footer-contact-item"><span class="ico">✉️</span><span class="txt"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SEA Holdings and Investmentss (Pty) Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ABOUT PAGE -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-about" class="page">
+  <div class="page-hero">
+    <div class="page-hero-grid"></div>
+    <div class="page-hero-content">
+      <div class="section-tag">Our Story</div>
+      <h1>ABOUT SEA HOLDINGS</h1>
+      <p class="sub">A Johannesburg-based team built on professionalism, quality workmanship, and reliable service delivery.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-narrow">
+      <div class="about-story">
+        <div class="about-visual reveal">
+          <div class="about-visual-inner">SEA</div>
+          <div class="about-visual-badge">
+            <div class="num">JHB</div>
+            <div class="txt">Based &amp; Proud</div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <div class="section-tag">Who We Are</div>
+          <h2>BUILT ON RELIABILITY</h2>
+          <p>SEA Holdings and Investmentss (Pty) Ltd is a proudly Johannesburg-based technical and branding solutions company. We bring together expertise in solar energy, security technology, climate control, and visual branding under one professional roof.</p>
+          <p>Our mission is simple: deliver high-quality, reliable services at competitive prices. Whether you're a homeowner looking to reduce your electricity bill, a business owner securing your premises, or a company building a bold brand identity — we have the expertise and the commitment to get it done right.</p>
+          <p>With a team of skilled technicians and creative professionals operating across Johannesburg and surrounding areas, we pride ourselves on showing up, delivering quality, and standing behind our work.</p>
+          <button class="btn-primary" onclick="showPage('contact')" style="margin-top: 16px;">Work With Us →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-block reveal">
+        <div class="num">4</div>
+        <div class="label">Service Categories</div>
+      </div>
+      <div class="stat-block reveal">
+        <div class="num">JHB</div>
+        <div class="label">Home Base</div>
+      </div>
+      <div class="stat-block reveal">
+        <div class="num">082</div>
+        <div class="label">751 6982</div>
+      </div>
+      <div class="stat-block reveal">
+        <div class="num">PTY</div>
+        <div class="label">Registered Company</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section-alt">
+    <div class="section-narrow">
+      <div style="text-align:center;" class="reveal">
+        <div class="section-tag" style="justify-content: center;">Our Core Values</div>
+        <h2 class="section-heading">WHAT DRIVES US</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <span class="value-icon">🎯</span>
+          <h3>Professional</h3>
+          <p>We operate with professionalism at every touchpoint — from the first call to final delivery. Our clients deserve no less.</p>
+        </div>
+        <div class="value-card reveal">
+          <span class="value-icon">🔒</span>
+          <h3>Reliable</h3>
+          <p>We deliver on our commitments. When we say we'll be there, we're there. When we say it'll be done, it's done right.</p>
+        </div>
+        <div class="value-card reveal">
+          <span class="value-icon">⭐</span>
+          <h3>Quality</h3>
+          <p>Quality materials, skilled technicians, and thorough work. We don't cut corners — your satisfaction is our standard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact-strip">
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">📞</div>
+      <div>
+        <div class="label">Call / WhatsApp</div>
+        <div class="value"><a href="tel:+27827516982">082 751 6982</a></div>
+      </div>
+    </div>
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">📍</div>
+      <div>
+        <div class="label">Address</div>
+        <div class="value">12 Collage Street, Malvern, Johannesburg</div>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="showPage('contact')" style="flex-shrink:0;">Contact Us Today →</button>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="name">SEA HOLDINGS AND INVESTMENTSS</div>
+        <div class="tagline">Reliable Technical &amp; Branding Solutions</div>
+        <p>Johannesburg-based company delivering professional technical and branding services.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a onclick="showPage('services')">Solar Panels</a>
+        <a onclick="showPage('services')">CCTV Systems</a>
+        <a onclick="showPage('services')">Air Conditioning</a>
+        <a onclick="showPage('services')">Branding</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('gallery')">Gallery</a>
+        <a onclick="showPage('contact')">Contact</a>
+        <a onclick="showPage('contact')">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><span class="ico">📍</span><span class="txt">12 Collage Street, Malvern, Johannesburg</span></div>
+        <div class="footer-contact-item"><span class="ico">📞</span><span class="txt"><a href="tel:+27827516982">082 751 6982</a></span></div>
+        <div class="footer-contact-item"><span class="ico">✉️</span><span class="txt"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SEA Holdings and Investmentss (Pty) Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- GALLERY PAGE -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-gallery" class="page">
+  <div class="page-hero">
+    <div class="page-hero-grid"></div>
+    <div class="page-hero-content">
+      <div class="section-tag">Portfolio</div>
+      <h1>OUR WORK</h1>
+      <p class="sub">A selection of our completed projects across solar installation, CCTV, air conditioning, and branding throughout Johannesburg.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-narrow">
+      <div class="filter-tabs reveal">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">All Projects</button>
+        <button class="filter-btn" onclick="filterGallery('solar', this)">☀️ Solar</button>
+        <button class="filter-btn" onclick="filterGallery('cctv', this)">📹 CCTV</button>
+        <button class="filter-btn" onclick="filterGallery('aircon', this)">❄️ Air Con</button>
+        <button class="filter-btn" onclick="filterGallery('branding', this)">✦ Branding</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item reveal" data-cat="solar">
+          <div class="gallery-item-inner">☀️</div>
+          <span class="cat-badge">Solar</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">Solar Installation</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="branding">
+          <div class="gallery-item-inner">🚐</div>
+          <span class="cat-badge">Branding</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">Vehicle Branding</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="cctv">
+          <div class="gallery-item-inner">📹</div>
+          <span class="cat-badge">CCTV</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">CCTV System</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="aircon">
+          <div class="gallery-item-inner">❄️</div>
+          <span class="cat-badge">Air Con</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">AC Installation</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="branding">
+          <div class="gallery-item-inner">🏪</div>
+          <span class="cat-badge">Branding</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">Shopfront Signage</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="solar">
+          <div class="gallery-item-inner">⚡</div>
+          <span class="cat-badge">Solar</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">Solar Array</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="cctv">
+          <div class="gallery-item-inner">🔐</div>
+          <span class="cat-badge">CCTV</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">Security Setup</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="branding">
+          <div class="gallery-item-inner">✦</div>
+          <span class="cat-badge">Branding</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">Corporate Branding</div></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="aircon">
+          <div class="gallery-item-inner">🌡️</div>
+          <span class="cat-badge">Air Con</span>
+          <div class="gallery-overlay"><div class="ico">🔍</div><div class="title">AC Unit Install</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact-strip">
+    <div class="contact-strip-item">
+      <div class="contact-strip-icon">💬</div>
+      <div>
+        <div class="label">Want work like this?</div>
+        <div class="value">Get in touch with us today</div>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="showPage('contact')" style="flex-shrink:0;">Request a Quote →</button>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="name">SEA HOLDINGS AND INVESTMENTSS</div>
+        <div class="tagline">Reliable Technical &amp; Branding Solutions</div>
+        <p>Johannesburg-based company delivering professional technical and branding services.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a onclick="showPage('services')">Solar Panels</a>
+        <a onclick="showPage('services')">CCTV Systems</a>
+        <a onclick="showPage('services')">Air Conditioning</a>
+        <a onclick="showPage('services')">Branding</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About Us</a>
+        <a onclick="showPage('contact')">Contact</a>
+        <a onclick="showPage('contact')">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><span class="ico">📍</span><span class="txt">12 Collage Street, Malvern, Johannesburg</span></div>
+        <div class="footer-contact-item"><span class="ico">📞</span><span class="txt"><a href="tel:+27827516982">082 751 6982</a></span></div>
+        <div class="footer-contact-item"><span class="ico">✉️</span><span class="txt"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SEA Holdings and Investmentss (Pty) Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- CONTACT PAGE -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-contact" class="page">
+  <div class="page-hero">
+    <div class="page-hero-grid"></div>
+    <div class="page-hero-content">
+      <div class="section-tag">Get In Touch</div>
+      <h1>CONTACT US</h1>
+      <p class="sub">Ready to get started? Send us a message and we'll get back to you with a free, no-obligation quote.</p>
+    </div>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-form-wrap reveal">
+      <h2>REQUEST A QUOTE</h2>
+      <p class="sub">Fill in the form below and a member of our team will contact you within 24 hours with pricing and availability.</p>
+
+      <form id="contactForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="e.g. 082 123 4567" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Service of Interest *</label>
+          <select required>
+            <option value="">— Select a service —</option>
+            <option>Solar Panel Supply &amp; Installation</option>
+            <option>CCTV Installation &amp; Surveillance Systems</option>
+            <option>Air Conditioning Supply &amp; Installation</option>
+            <option>Vehicle Branding</option>
+            <option>Signage</option>
+            <option>Corporate Branding</option>
+            <option>Multiple Services</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us more about your project, location, or requirements..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Send Message →</button>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <span class="ico">✅</span>
+        <h4>Message Sent Successfully!</h4>
+        <p>Thank you for contacting SEA Holdings. We'll get back to you within 24 hours with your quote.</p>
+      </div>
+    </div>
+
+    <div class="contact-info-wrap reveal">
+      <h2>GET IN TOUCH</h2>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">📍</div>
+        <div>
+          <div class="lbl">Physical Address</div>
+          <div class="val">12 Collage Street<br>Malvern, Johannesburg</div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">📞</div>
+        <div>
+          <div class="lbl">Call / WhatsApp</div>
+          <div class="val"><a href="tel:+27827516982">082 751 6982</a></div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">✉️</div>
+        <div>
+          <div class="lbl">Email Address</div>
+          <div class="val"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">🕐</div>
+        <div>
+          <div class="lbl">Business Hours</div>
+          <div class="val">Mon–Fri: 08:00 – 17:00<br>Sat: 08:00 – 13:00</div>
+        </div>
+      </div>
+
+      <div style="margin-top: 32px;">
+        <a href="https://wa.me/27827516982?text=Hello%20SEA%20Holdings%2C%20I%27d%20like%20to%20enquire%20about%20your%20services" target="_blank" style="display: flex; align-items: center; gap: 12px; background: #25D366; color: white; padding: 16px 24px; text-decoration: none; font-family: 'Barlow Condensed'; font-size: 16px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; transition: background 0.2s;" onmouseover="this.style.background='#20b558'" onmouseout="this.style.background='#25D366'">
+          <svg viewBox="0 0 24 24" style="width:24px;height:24px;fill:white;flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.855L0 24l6.337-1.521A11.933 11.933 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.001-1.366l-.36-.213-3.76.902.939-3.652-.234-.375A9.818 9.818 0 0112 2.182c5.42 0 9.818 4.397 9.818 9.818 0 5.42-4.398 9.818-9.818 9.818z"/></svg>
+          WhatsApp Us Now
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="map-box" style="margin: 0 40px 100px; max-width: calc(100% - 80px);">
+    <div class="map-placeholder">
+      <span class="icon">📍</span>
+      <h3>12 COLLAGE STREET, MALVERN, JOHANNESBURG</h3>
+      <p>Find us on Google Maps — we're conveniently located in Malvern, Johannesburg</p>
+      <a href="https://maps.google.com/?q=12+Collage+Street+Malvern+Johannesburg" target="_blank" style="display:inline-block;margin-top:20px;padding:12px 24px;background:var(--navy);color:var(--gold);font-family:'Barlow Condensed';font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;">Open in Google Maps →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="name">SEA HOLDINGS AND INVESTMENTSS</div>
+        <div class="tagline">Reliable Technical &amp; Branding Solutions</div>
+        <p>Johannesburg-based company delivering professional technical and branding services.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a onclick="showPage('services')">Solar Panels</a>
+        <a onclick="showPage('services')">CCTV Systems</a>
+        <a onclick="showPage('services')">Air Conditioning</a>
+        <a onclick="showPage('services')">Branding</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About Us</a>
+        <a onclick="showPage('gallery')">Gallery</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><span class="ico">📍</span><span class="txt">12 Collage Street, Malvern, Johannesburg</span></div>
+        <div class="footer-contact-item"><span class="ico">📞</span><span class="txt"><a href="tel:+27827516982">082 751 6982</a></span></div>
+        <div class="footer-contact-item"><span class="ico">✉️</span><span class="txt"><a href="mailto:seaholdingsinvestmentsptyltd@gmail.com">seaholdingsinvestmentsptyltd@gmail.com</a></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SEA Holdings and Investmentss (Pty) Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- WHATSAPP FAB -->
+<a class="whatsapp-fab" href="https://wa.me/27827516982?text=Hello%20SEA%20Holdings%2C%20I%27d%20like%20to%20enquire%20about%20your%20services" target="_blank" title="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.855L0 24l6.337-1.521A11.933 11.933 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.001-1.366l-.36-.213-3.76.902.939-3.652-.234-.375A9.818 9.818 0 0112 2.182c5.42 0 9.818 4.397 9.818 9.818 0 5.42-4.398 9.818-9.818 9.818z"/></svg>
+</a>
+
+<script>
+  // ─── PAGE ROUTING ───
+  function showPage(name) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + name).classList.add('active');
+    window.scrollTo(0, 0);
+
+    // Update nav active states
+    document.querySelectorAll('.nav-links a[data-page]').forEach(a => {
+      a.classList.toggle('active', a.dataset.page === name);
+    });
+
+    // Trigger reveal for new page
+    setTimeout(initReveal, 100);
+  }
+
+  // ─── SERVICE ANCHOR NAV ───
+  function scrollToService(id) {
+    const el = document.getElementById('svc-' + id);
+    if (!el) return;
+    const offset = 72 + 48; // nav + anchor nav
+    const top = el.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({ top, behavior: 'smooth' });
+
+    // Update anchor active
+    document.querySelectorAll('.anchor-btn').forEach(b => b.classList.remove('active'));
+    event.currentTarget.classList.add('active');
+  }
+
+  // ─── GALLERY FILTER ───
+  function filterGallery(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      if (cat === 'all' || item.dataset.cat === cat) {
+        item.style.display = '';
+        item.style.animation = 'fadeSlideUp 0.4s ease both';
+      } else {
+        item.style.display = 'none';
+      }
+    });
+  }
+
+  // ─── FORM SUBMIT ───
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('contactForm');
+    const success = document.getElementById('formSuccess');
+    form.style.display = 'none';
+    success.style.display = 'block';
+  }
+
+  // ─── SCROLL REVEAL ───
+  function initReveal() {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.page.active .reveal').forEach(el => {
+      observer.observe(el);
+    });
+  }
+
+  // ─── INIT ───
+  initReveal();
+
+  // Re-run reveal on scroll
+  document.addEventListener('scroll', () => {
+    document.querySelectorAll('.page.active .reveal:not(.visible)').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 60) {
+        el.classList.add('visible');
+      }
+    });
+  }, { passive: true });
+
+  // Auto-reveal visible elements on load
+  setTimeout(() => {
+    document.querySelectorAll('.page.active .reveal').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight) {
+        el.classList.add('visible');
+      }
+    });
+  }, 300);
+</script>
+</body>
+</html>
